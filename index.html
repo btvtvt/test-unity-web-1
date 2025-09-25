@@ -52,12 +52,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/v1_web.loader.js";
+      var loaderUrl = buildUrl + "/v1_web_with_fallback.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/v1_web.data.br",
-        frameworkUrl: buildUrl + "/v1_web.framework.js.br",
-        codeUrl: buildUrl + "/v1_web.wasm.br",
+        dataUrl: buildUrl + "/v1_web_with_fallback.data.unityweb",
+        frameworkUrl: buildUrl + "/v1_web_with_fallback.framework.js.unityweb",
+        codeUrl: buildUrl + "/v1_web_with_fallback.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "testbuild1",
